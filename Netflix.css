@@ -12,7 +12,7 @@ body {
 }
 
 .background-Image {
-  background-image: url(./images/background\ image.jpg);
+  background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/6fd9d446-cd78-453a-8c9c-417ed3e00422/web/PK-en-20251117-TRIFECTA-perspective_ecfc8e54-6ce6-41b7-940d-34f4bad664c9_large.jpg");
   height: 90vh;
   background-repeat: no-repeat;
   background-size: cover;
@@ -248,6 +248,10 @@ span {
   border-radius: 8px;
   overflow: hidden;
   padding: 20px;
+  
+}
+.card-wrapper:hover{
+  cursor: pointer;
 }
 
 .card-wrapper img {
